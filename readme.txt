@@ -1,3 +1,7 @@
+This readme is okay. There is a small issue with the names like main.py because there is no main.py file only ui.py and QRGEN is written incorrectly in readme and in the ui.py file
+The explanation is good and everything can be understood pretty easily.
+
+
 QR Code Generator
 Description
 This project is a simple Python program that generates QR codes for websites. The user can enter a website URL, and the program creates a scannable QR code and saves it as a PNG image.
@@ -39,7 +43,5 @@ Enter the website URL: (example) google.com
 Output:
 Saved scannable PNG image to website_qr.png
 
-This readme is okay. There is a small issue with the names like main.py because there is no main.py file only ui.py and QRGEN is written incorrectly in readme and in the ui.py file
-The explanation is good and everything can be understood pretty easily.
 
 
